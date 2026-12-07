@@ -1,0 +1,234 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Web Authoring - Semester 3</title>
+    <link href="styles.css" rel="stylesheet" type="text/css">
+    <link href="styledropdownmenu.css" rel="stylesheet" type="text/css">
+    <link href="programs.css" rel="stylesheet" type="text/css">
+    <link href="MWD_Semesters.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<div class="wraper">
+    <div class="datetime">
+        <div class="date">October 11, 2025</div>
+        <div class="login" id="loginBtn" style="cursor: pointer;">Login</div>
+<div class="search">Search
+    <input type="text" id="searchitem" placeholder="Enter your content to search" required>
+    <button onclick="performSearch()" style="padding: 2px 8px; cursor: pointer;">Go</button>
+</div>
+    </div>
+    
+    <div class="header">
+        <div class="logo1"><img src="images/appliedcollege.jpg" width="350" height="150" alt="Applied College Logo"/></div>
+        <div class="banner"><img src="images/banner1.jpeg" width="630" height="150" alt="Web Technologies Banner"/></div>
+        <div class="logo2"><img src="images/jazan.jpg" width="350" height="150" alt="Jazan University Logo"/></div> 
+    </div>
+    
+    <div class="navbar">
+        <div class="menuitem1">About</div>
+        <div class="dropdown">
+            <button class="dropbtn">Programs ▼</button>
+            <div class="dropdown-content">
+                <a href="semesters.html">Multimedia Web Technologies</a>
+                <a href="#dev">Cyber Security</a>
+            </div>
+        </div>
+        
+        <div class="dropdown">
+            <button class="dropbtn">Faculty ▼</button>
+            <div class="dropdown-content">
+                <a href="semesters.html">Multimedia Web Technologies</a>
+                <a href="#dev">Cyber Security</a>
+            </div>
+        </div>
+        <div class="menuitem4">Events</div>
+        <div class="menuitem5">Contact Us</div>
+    </div>
+ 
+    <div class="maincontent">
+        <div class="content1">
+            <div id="apDiv1"><a href="semesters1.html">Semester 1</a></div>
+            <div id="apDiv2"><a href="semesters2.html">Semester 2</a></div>
+            <div id="apDiv3"><a href="semesters3.html">Semester 3</a></div>
+            <div id="apDiv4"><a href="semesters4.html">Semester 4</a></div>
+        </div>
+ 
+        <div class="content2">
+            <p>Courses</p>
+            <div id="apDiv5"><b>MWD210 – Scripting Programming</b></div>
+            <div id="apDiv6"><b>MWD211 – UX Design</b></div>
+            <div id="apDiv7"><b>MWD212 – Web Authoring</b></div>
+            <div id="apDiv8"><b>MWD213 – Multiplatform Animations</b></div>
+
+            <div id="apDiv13">
+                <h3>Description of the Course</h3>
+                This course to introduce students to web authoring. Students will learn 
+                web authoring concepts, content management techniques, and creating 
+                dynamic web pages using authoring tools. Moreover, students will learn
+                Adobe Dreamweaver web authoring tool in specific, and create more 
+                resilient, effective, and manage.
+            </div>
+
+            <div id="apDiv12">
+                <h3>Description of the Course</h3>
+                This course to introduce students to web authoring. Students will learn 
+                web authoring concepts, content management techniques, and creating 
+                dynamic web pages using authoring tools. Moreover, students will learn
+                Adobe Dreamweaver web authoring tool in specific, and create more 
+                resilient, effective, and manage.
+            </div>
+
+            <div id="apDiv17">
+                <h3>Description of the Course</h3>
+                This course to introduce students to web authoring. Students will learn 
+                web authoring concepts, content management techniques, and creating 
+                dynamic web pages using authoring tools. Moreover, students will learn
+                Adobe Dreamweaver web authoring tool in specific, and create more 
+                resilient, effective, and manage.
+            </div>
+        </div> 
+    </div> 
+
+    <div id="apDiv8"><b>MWD213 – Multiplatform Animations</b></div>
+            <div id="apDiv9"><b>MWD214 – Network Technologies</b></div>
+            <div id="apDiv10"><b>MWD215 – Professional Ethics in IT</b></div>
+
+            <div id="apDiv14">
+                <h3>Description of the Course</h3>
+                This course to introduce students to web authoring. Students will learn 
+                web authoring concepts, content management techniques.
+            </div>
+            <div id="apDiv15">
+                <h3>Description of the Course</h3>
+                This course to introduce students to web authoring. Students will learn 
+                web authoring concepts, content management techniques.
+            </div>
+            <div id="apDiv16">
+                <h3>Description of the Course</h3>
+                This course to introduce students to web authoring. Students will learn 
+                web authoring concepts, content management techniques.
+            </div>
+        </div> 
+    </div> 
+    
+    <div class="footer">&copy;2026 design by ahmad hussin hrissy, Lecturer, Applied College, Jazan University</div>
+</div>
+
+<!-- نافذة تسجيل الدخول وإنشاء الحساب المتفاعلة -->
+<div id="loginModal" style="display:none; position:fixed; z-index:999; left:0; top:0; width:100%; height:100%; background-color:rgba(0,0,0,0.5);">
+    <div style="background-color:#fff; margin:8% auto; padding:25px; width:400px; border-radius:15px; position:relative; box-shadow: 0px 5px 15px rgba(0,0,0,0.3);">
+        <span id="closeModal" style="position:absolute; right:15px; top:10px; font-size:24px; cursor:pointer; color:#888;">&times;</span>
+        
+        <!-- 1. نموذج تسجيل الدخول (يظهر أولاً افتراضياً) -->
+        <div id="signInBox">
+            <h2 style="text-align:center; color:#5c2d91; margin-bottom:5px;">Welcome Back</h2>
+            <p style="text-align:center; color:#666; font-size:13px; margin-bottom:20px;">Sign in to your account to continue</p>
+            <form>
+                <div style="margin-bottom:15px;">
+                    <label style="display:block; margin-bottom:5px; font-weight:bold; font-size:13px;">Email Address</label>
+                    <input type="email" placeholder="Enter your email" required style="width:100%; padding:9px; border:1px solid #ccc; border-radius:5px; box-sizing:border-box;">
+                </div>
+                <div style="margin-bottom:20px;">
+                    <label style="display:block; margin-bottom:5px; font-weight:bold; font-size:13px;">Password</label>
+                    <input type="password" placeholder="Enter your password" required style="width:100%; padding:9px; border:1px solid #ccc; border-radius:5px; box-sizing:border-box;">
+                </div>
+                <button type="submit" style="width:100%; padding:10px; background-color:#5c2d91; color:white; border:none; border-radius:5px; cursor:pointer; font-weight:bold; font-size:15px;">Sign In</button>
+            </form>
+            
+            <!-- زر الانتقال إلى Sign Up -->
+            <p style="text-align:center; margin-top:20px; font-size:13px; color:#666;">
+                Don't have an account? 
+                <span id="showSignUp" style="color:#5c2d91; font-weight:bold; cursor:pointer; text-decoration:underline;">Sign Up</span>
+            </p>
+        </div>
+
+        <!-- 2. نموذج إنشاء الحساب (مخفي افتراضياً ولا يظهر إلا عند الضغط على Sign Up) -->
+        <div id="signUpBox" style="display: none;">
+            <h2 style="text-align:center; color:#5c2d91; margin-bottom:15px;">Sign Up</h2>
+            <form>
+                <div style="margin-bottom:12px;">
+                    <label style="display:block; margin-bottom:3px; font-weight:bold; font-size:13px;">Name</label>
+                    <input type="text" placeholder="Enter your name" required style="width:100%; padding:8px; border:1px solid #ccc; border-radius:5px; box-sizing:border-box;">
+                </div>
+                <div style="margin-bottom:12px;">
+                    <label style="display:block; margin-bottom:3px; font-weight:bold; font-size:13px;">Email</label>
+                    <input type="email" placeholder="Enter your email" required style="width:100%; padding:8px; border:1px solid #ccc; border-radius:5px; box-sizing:border-box;">
+                </div>
+                <div style="margin-bottom:15px;">
+                    <label style="display:block; margin-bottom:3px; font-weight:bold; font-size:13px;">Password</label>
+                    <input type="password" placeholder="Enter your password" required style="width:100%; padding:8px; border:1px solid #ccc; border-radius:5px; box-sizing:border-box;">
+                </div>
+                <button type="submit" style="width:100%; padding:10px; background-color:#5c2d91; color:white; border:none; border-radius:5px; cursor:pointer; font-weight:bold; font-size:15px;">CREATE ACCOUNT</button>
+            </form>
+            
+            <!-- زر العودة إلى Sign In -->
+            <p style="text-align:center; margin-top:20px; font-size:13px; color:#666;">
+                Already have an account? 
+                <span id="showSignIn" style="color:#5c2d91; font-weight:bold; cursor:pointer; text-decoration:underline;">Sign In</span>
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- كود JavaScript للتحكم بالنافذة والتبديل بين النموذجين -->
+<script>
+    const modal = document.getElementById('loginModal');
+    const loginBtn = document.getElementById('loginBtn');
+    const closeModal = document.getElementById('closeModal');
+    const signInBox = document.getElementById('signInBox');
+    const signUpBox = document.getElementById('signUpBox');
+    const showSignUp = document.getElementById('showSignUp');
+    const showSignIn = document.getElementById('showSignIn');
+
+    // فتح النافذة وإظهار نموذج Sign In دائماً في البداية
+    if(loginBtn) {
+        loginBtn.onclick = function() {
+            modal.style.display = "block";
+            signInBox.style.display = "block";
+            signUpBox.style.display = "none";
+        }
+    }
+    
+    // إغلاق النافذة
+    if(closeModal) {
+        closeModal.onclick = function() {
+            modal.style.display = "none";
+        }
+    }
+    
+    window.onclick = function(event) {
+        if (event.target == modal) {
+            modal.style.display = "none";
+        }
+    }
+
+    // التبديل إلى نموذج Sign Up عند الضغط عليها في الأسفل
+    if(showSignUp) {
+        showSignUp.onclick = function() {
+            signInBox.style.display = "none";
+            signUpBox.style.display = "block";
+        }
+    }
+
+    // العودة إلى نموذج Sign In عند الضغط على العودة
+    if(showSignIn) {
+        showSignIn.onclick = function() {
+            signUpBox.style.display = "none";
+            signInBox.style.display = "block";
+        }
+    }
+function performSearch() {
+            let query = document.getElementById('searchitem').value.trim();
+            if (query === "") {
+                alert("Please enter a keyword to search.");
+                return;
+            }
+            let found = window.find(query);
+            if (!found) {
+                alert("Otherwise not found");
+            }
+        }
+</script>
+</body>
+</html>

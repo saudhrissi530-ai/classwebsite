@@ -1,0 +1,118 @@
+/* CSS Document */
+
+.datetime {
+    background-color: #339;
+    height: 30px;
+    width: 100%;
+    float: left;
+}
+.date {
+    background-color: #096;
+    margin: 1px;
+    padding: 1px;
+    float: left;
+    width: 40%;
+    height: 30px;
+}
+.login {
+    background-color: #FF3;
+    margin: 1px;
+    padding: 1px;
+    float: left;
+    height: 30px;
+    width: 33%;
+    text-align: center;
+}
+.header {
+    background-color: #66F;
+    margin: 0px;
+    padding: 0px;
+    height: 150px;
+    width: 100%;
+    float: left;
+}
+.logo1 {
+    background-color: orange;
+    float: left;
+    height: 150px;
+    width: 350px;
+}
+.banner {
+    background-color: #F00;
+    margin: 0px;
+    padding:0px;
+    height: 150px;
+    width: 630px;
+    float: left;
+}
+.logo2 {
+    background-color: #63C;
+    height: 150px;
+    width: 350px;
+    float: left;
+}
+.navbar {
+    background-color: #066;
+    margin: 0px;
+    padding: 0px;
+    height: 30px;
+    width: 100%;
+    float: left;
+}
+
+.content1 {
+    background-color: #0FF;
+    height: 500px;
+    width: 20%;
+    float: left;
+}
+.content2 {
+    background-color: #F0F;
+    height: 500px;
+    width: 80%;
+    float: left;
+}
+.footer {
+    background-color: #FF0;
+    margin: 0px;
+    padding: 0px;
+    height: 300px;
+    width: 100%;
+    float: left;
+}
+.menuitem1 {
+    background-color: #0F6;
+    float: left;
+    height: 30px;
+    width: 20%;
+    padding: 2px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+}
+.menuitem4 {
+    background-color: orange;
+    float: left;
+    height: 30px;
+    width: 20%;
+    padding: 2px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+.menuitem5 {
+    background-color: yellow;
+    float: left;
+    height: 30px;
+    width: 18%;
+    padding: 2px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+.search {
+    background-color: #0F0;
+    float: left;
+    height: 30px;
+    width: 26%;
+}
